@@ -11,12 +11,12 @@
   <meta name="color-scheme" content="dark" />
   <meta name="darkreader-lock" />
   <title>Kouddy+ TV | Abre Kouddy+ en el navegador de tu TV</title>
-  <!-- Para que Google muestre esta pagina cuando el cliente busca "tv.kouddy.online" (2026-11-20). -->
+  <!-- Para que Google muestre esta pagina cuando el cliente busca "kouddyplus.mooo.com" (2026-11-20). -->
   <meta name="description" content="Kouddy+ TV: abre la plataforma de Kouddy+ directo en el navegador de tu Smart TV (Samsung, LG, Hisense, Google TV). Activa tu TV con el codigo en pantalla." />
-  <link rel="canonical" href="http://tv.kouddy.online/" />
+  <link rel="canonical" href="http://kouddyplus.mooo.com/" />
   <meta property="og:title" content="Kouddy+ TV" />
   <meta property="og:description" content="Abre Kouddy+ directo en el navegador de tu Smart TV." />
-  <meta property="og:url" content="http://tv.kouddy.online/" />
+  <meta property="og:url" content="http://kouddyplus.mooo.com/" />
   <script>
     // La pagina del TV vive SOLO en http: el video del proveedor es http, y el
     // navegador guarda el codigo del TV por separado en http y en https (si un
@@ -25,7 +25,7 @@
     // subir a https y la pagina quedaba rebotando sin parar (paso 2026-11-02 en
     // Chrome de PC). Se redirige UNA vez; si regresa a https, se queda aqui y
     // le explica al cliente como permitir el video.
-    if (location.protocol === 'https:' && location.hostname === 'tv.kouddy.online') {
+    if (location.protocol === 'https:' && location.hostname === 'kouddyplus.mooo.com') {
       var kdLooped = /[?&]h=1/.test(location.search);
       try { if (sessionStorage.getItem('kd_https_try')) kdLooped = true; sessionStorage.setItem('kd_https_try', '1'); } catch (e) {}
       if (!kdLooped) {
@@ -35,8 +35,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="./assets/tv--rWj6TF1.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/update-BlQdR-CC.js">
+  <script type="module" crossorigin src="./assets/tv-CYbsxEE_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/update-CF9vD_tC.js">
   <link rel="stylesheet" crossorigin href="./assets/tv-jKSfCvix.css">
   <script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
   <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
@@ -71,7 +71,7 @@
       </div>
       <div class="split-qr">
         <div id="activate-qr" class="qr-box"></div>
-        <p class="qr-caption">kouddy.online/activar</p>
+        <p class="qr-caption">kouddy.vercel.app/activar</p>
       </div>
     </section>
 
@@ -100,7 +100,7 @@
         <div id="pair-qr" class="qr-box"></div>
         <p class="qr-caption">Código del TV: <strong id="pair-code"></strong></p>
         <div id="link-box" class="link-box" style="display:none">
-          <p>¿No funciona el QR? Entra a <strong>tv.kouddy.online/control</strong> y escribe:</p>
+          <p>¿No funciona el QR? Entra a <strong>kouddyplus.mooo.com/control</strong> y escribe:</p>
           <p id="link-code" class="link-code"></p>
         </div>
       </div>
@@ -121,7 +121,7 @@
       <div id="pause-link" class="pause-link">
         <div id="pause-link-qr" class="pause-link-qr"></div>
         <div class="pause-link-text">
-          <p><strong>Conecta tu celular</strong><br>Escanea el QR o escribe en la app o en tv.kouddy.online/control:</p>
+          <p><strong>Conecta tu celular</strong><br>Escanea el QR o escribe en la app o en kouddyplus.mooo.com/control:</p>
           <p id="pause-link-code" class="pause-link-code"></p>
         </div>
       </div>
@@ -155,6 +155,6 @@
   </script>
   <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
   <script nomodule crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-C64qYCu2.js"></script>
-  <script nomodule crossorigin id="vite-legacy-entry" data-src="./assets/tv-legacy-CgPXAiuE.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+  <script nomodule crossorigin id="vite-legacy-entry" data-src="./assets/tv-legacy-oa7eYwnN.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
 </body>
 </html>

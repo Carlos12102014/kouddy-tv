@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://tv.kouddy.online/sitemap.xml
+Sitemap: http://kouddyplus.mooo.com/sitemap.xml
